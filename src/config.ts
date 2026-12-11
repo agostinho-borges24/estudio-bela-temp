@@ -4,23 +4,23 @@
  * Deixe `src` vazio para mostrar o arco em degradê.
  */
 export const siteConfig = {
-  nome: "Estúdio Bela",
+  nome: "Mara Tranças",
   slogan: "Cabelo, unhas e maquilhagem com tempo para si.",
   descricao:
     "Um salão calmo no coração de Benguela, onde cada visita é feita sem pressa — do penteado à última camada de verniz.",
   seo: {
-    titulo: "Estúdio Bela — Salão de beleza em Benguela",
+    titulo: "Mara Tranças — Salão de beleza",
     descricao:
-      "Tranças, corte e escova, manicure, pedicure e maquilhagem em Benguela. Veja os preços em kwanzas e marque pelo WhatsApp.",
+      "Tranças, corte e escova, manicure, pedicure e maquilhagem. Veja os preços e marque pelo WhatsApp.",
   },
   // Número internacional, só dígitos (Angola: 244...)
-  whatsapp: "244923000000",
-  mensagemGeral: "Olá! Gostaria de marcar um horário no Estúdio Bela.",
+  whatsapp: "244932138572",
+  mensagemGeral: "Olá! Vim pelo site e de gostaria de marcar um horário no salão Mara Tranças.",
   // Use {servico} e {nome} na mensagem de marcação.
-  mensagemServico: "Olá! Quero marcar: {servico} ({nome}).",
+  mensagemServico: "Olá! Vim pelo site e quero marcar: {servico} no salão {nome}.",
   morada: {
-    linha1: "Rua 10 de Fevereiro, n.º 45",
-    linha2: "Bairro da Graça, Benguela",
+    linha1: "Rua António José de Almeida, Benguela",
+    /* linha2: "Bairro da Graça, Benguela", */
     mapa: "https://www.google.com/maps/search/?api=1&query=Benguela%2C+Angola",
   },
   horario: [
@@ -29,8 +29,8 @@ export const siteConfig = {
     { dias: "Domingo", horas: "Fechado" },
   ],
   redes: {
-    instagram: "https://instagram.com/estudiobela",
-    facebook: "https://facebook.com/estudiobela",
+    instagram: "https://www.instagram.com/mara_trancas01/",
+    facebook: "https://web.facebook.com/maratrancas01",
   },
   textos: {
     nav: { servicos: "Serviços", galeria: "Galeria", equipa: "Equipa", contacto: "Contacto" },
@@ -40,7 +40,7 @@ export const siteConfig = {
     botaoMapa: "Ver no mapa",
     whatsappFlutuante: "Falar connosco no WhatsApp",
     servicosTitulo: "Serviços e preços",
-    servicosIntro: "Preços indicativos em kwanzas. Confirmamos o valor final na marcação.",
+    servicosIntro: "Preços indicativos. Confirmamos o valor final na marcação.",
     galeriaTitulo: "O nosso espaço",
     galeriaIntro: "Um pouco do que fazemos, todos os dias.",
     equipaTitulo: "Quem cuida de si",
@@ -58,13 +58,17 @@ export const siteConfig = {
     { nome: "Manicure e pedicure", descricao: "Cuidado completo das unhas, com verniz ou gel.", preco: 5000, aPartirDe: false },
     { nome: "Maquilhagem", descricao: "Do dia a dia a noivas, com produtos para todos os tons de pele.", preco: 10000, aPartirDe: true },
   ],
+  hero: {
+    src: "public/images/Mara-1.webp",
+    alt: "Mara a fazer tranças",
+  },
   galeria: [
-    { src: "", alt: "Tranças finalizadas" },
-    { src: "", alt: "Cadeiras do salão" },
-    { src: "", alt: "Manicure em gel" },
-    { src: "", alt: "Maquilhagem de noiva" },
-    { src: "", alt: "Penteado para festa" },
-    { src: "", alt: "Recanto de espera" },
+    { src: "public/images/Mara-2.webp", alt: "Tranças finalizadas" },
+    { src: "public/images/Mara-7.webp", alt: "Cadeiras do salão" },
+    { src: "public/images/Mara-3.webp", alt: "Manicure em gel" },
+    { src: "public/images/Mara-4.webp", alt: "Maquilhagem de noiva" },
+    { src: "public/images/Mara-5.webp", alt: "Penteado para festa" },
+    { src: "public/images/Mara-6.webp", alt: "Recanto de espera" },
   ],
   equipa: [
     { nome: "Marta", funcao: "Cabeleireira", bio: "Especialista em tranças e cabelo natural, há mais de dez anos." },
