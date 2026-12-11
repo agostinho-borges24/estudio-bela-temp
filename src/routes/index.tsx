@@ -169,7 +169,7 @@ function Index() {
             <div className="rounded-3xl border border-border p-8">
               <h3 className="flex items-center gap-2 text-2xl font-medium"><MapPin className="size-5 text-primary" aria-hidden />{t.moradaTitulo}</h3>
               <address className="mt-6 not-italic text-muted-foreground">{c.morada.linha1}<br />{c.morada.linha2}</address>
-              <PillLink href={c.morada.mapa} external className="mt-6">{t.botaoMapa}</PillLink>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d615.4771787383993!2d13.405439266368193!3d-12.5855332133525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1spt-PT!2sao!4v1796982265713!5m2!1spt-PT!2sao" width="400" height="300" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
               <h4 className="mt-8 text-sm uppercase tracking-widest text-muted-foreground">{t.redesTitulo}</h4>
               <div className="mt-3 flex gap-3">
                 <PillLink href={c.redes.instagram} external variant="outline" className="px-4"><Instagram className="size-4" aria-hidden />Instagram</PillLink>
