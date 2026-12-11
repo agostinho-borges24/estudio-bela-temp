@@ -78,7 +78,7 @@ function Index() {
           </div>
           <div className="relative mx-auto w-full max-w-sm">
             <div className="absolute -inset-3 rounded-[999px_999px_1.75rem_1.75rem] border border-primary/40" aria-hidden />
-            <Arch src={c.galeria[0]?.src} alt={c.galeria[0]?.alt ?? c.nome} className="aspect-[3/4] w-full shadow-soft" />
+            <Arch src={c.hero.src} alt={c.hero.alt} className="aspect-[3/4] w-full" />
           </div>
         </section>
 
@@ -111,7 +111,7 @@ function Index() {
           <SectionTitle title={t.galeriaTitulo} intro={t.galeriaIntro} />
           <ul className="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6">
             {c.galeria.map((g, i) => (
-              <li key={i} className={i % 3 === 1 ? "md:translate-y-10" : ""}>
+              <li key={i} className={i % 3 === 2 ? "md:translate-y-10" : ""}>
                 <Arch src={g.src} alt={g.alt} className="aspect-[3/4] w-full" />
               </li>
             ))}
@@ -168,7 +168,7 @@ function Index() {
             </div>
             <div className="rounded-3xl border border-border p-8">
               <h3 className="flex items-center gap-2 text-2xl font-medium"><MapPin className="size-5 text-primary" aria-hidden />{t.moradaTitulo}</h3>
-              <address className="mt-6 not-italic text-muted-foreground">{c.morada.linha1}<br />{c.morada.linha2}</address>
+              <address className="mt-6 mb-4 not-italic text-muted-foreground">{c.morada.linha1}<br />{/* {c.morada.linha2} */}</address>
               <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d615.4771787383993!2d13.405439266368193!3d-12.5855332133525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1spt-PT!2sao!4v1796982265713!5m2!1spt-PT!2sao" width="400" height="300" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
               <h4 className="mt-8 text-sm uppercase tracking-widest text-muted-foreground">{t.redesTitulo}</h4>
               <div className="mt-3 flex gap-3">
