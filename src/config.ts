@@ -4,18 +4,18 @@
  * Deixe `src` vazio para mostrar o arco em degradê.
  */
 export const siteConfig = {
-  nome: "Mara Tranças",
+  nome: "Salão Bela",
   slogan: "Cabelo, unhas e maquilhagem com tempo para si.",
   descricao:
     "Um salão calmo no coração de Benguela, onde cada visita é feita sem pressa — do penteado à última camada de verniz.",
   seo: {
-    titulo: "Mara Tranças — Salão de beleza",
+    titulo: "Salão Bela — Salão de beleza",
     descricao:
       "Tranças, corte e escova, manicure, pedicure e maquilhagem. Veja os preços e marque pelo WhatsApp.",
   },
   // Número internacional, só dígitos (Angola: 244...)
   whatsapp: "244932138572",
-  mensagemGeral: "Olá! Vim pelo site e de gostaria de marcar um horário no salão Mara Tranças.",
+  mensagemGeral: "Olá! Vim pelo site e de gostaria de marcar um horário no salão Salão Bela.",
   // Use {servico} e {nome} na mensagem de marcação.
   mensagemServico: "Olá! Vim pelo site e quero marcar: {servico} no salão {nome}.",
   morada: {
@@ -29,8 +29,8 @@ export const siteConfig = {
     { dias: "Domingo", horas: "Fechado" },
   ],
   redes: {
-    instagram: "https://www.instagram.com/mara_trancas01/",
-    facebook: "https://web.facebook.com/maratrancas01",
+    instagram: "https://www.instagram.com/salaobela/",
+    facebook: "https://web.facebook.com/salaobela",
   },
   textos: {
     nav: { servicos: "Serviços", galeria: "Galeria", equipa: "Equipa", contacto: "Contacto" },
@@ -59,16 +59,16 @@ export const siteConfig = {
     { nome: "Maquilhagem", descricao: "Do dia a dia a noivas, com produtos para todos os tons de pele.", preco: 10000, aPartirDe: true },
   ],
   hero: {
-    src: "public/images/Mara-1.webp",
-    alt: "Mara a fazer tranças",
+    src: "public/images/",
+    alt: "Salão Bela - Interior do salão com cadeiras e espelhos",
   },
   galeria: [
-    { src: "public/images/Mara-2.webp", alt: "Tranças finalizadas" },
-    { src: "public/images/Mara-7.webp", alt: "Cadeiras do salão" },
-    { src: "public/images/Mara-3.webp", alt: "Manicure em gel" },
-    { src: "public/images/Mara-4.webp", alt: "Maquilhagem de noiva" },
-    { src: "public/images/Mara-5.webp", alt: "Penteado para festa" },
-    { src: "public/images/Mara-6.webp", alt: "Recanto de espera" },
+    { src: "public/images/", alt: "Tranças finalizadas" },
+    { src: "public/images/", alt: "Cadeiras do salão" },
+    { src: "public/images/", alt: "Manicure em gel" },
+    { src: "public/images/", alt: "Maquilhagem de noiva" },
+    { src: "public/images/", alt: "Penteado para festa" },
+    { src: "public/images/", alt: "Recanto de espera" },
   ],
   equipa: [
     { nome: "Marta", funcao: "Cabeleireira", bio: "Especialista em tranças e cabelo natural, há mais de dez anos." },
